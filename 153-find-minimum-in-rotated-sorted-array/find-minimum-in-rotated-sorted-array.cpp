@@ -11,9 +11,9 @@ public:
                 return nums[left];
             }
 
-            if(nums[mid] > nums[mid+1]) {
-                return nums[mid+1];
-            }
+            // if(nums[mid] > nums[mid+1]) {
+            //     return nums[mid+1];
+            // }
             else if(nums[mid]>=nums[left]){
                 left=mid+1;
             }
