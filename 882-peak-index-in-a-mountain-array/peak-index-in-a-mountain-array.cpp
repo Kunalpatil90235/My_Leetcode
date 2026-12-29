@@ -2,7 +2,7 @@ class Solution {
 public:
     int peakIndexInMountainArray(vector<int>& arr) {
         int left=0;
-        int right=arr.size();
+        int right=arr.size()-1;
         int ans=-1;
         while(left<right){
             int mid=(right+left)/2;
