@@ -1,14 +1,21 @@
+
 class Solution {
 public:
     int findPeakElement(vector<int>& nums) {
-        int ans=0;
-        int n=nums.size();
-        for(int i=1;i<n;i++){
-            if(nums[i]>nums[i-1]){
-                ans=i;
-                continue;
+        int low = 0;
+        int high = nums.size() - 1;
+
+        while (low < high) {
+            int mid = low + (high - low) / 2;
+
+            if (nums[mid] > nums[mid + 1]) {
+                high = mid;
+            }
+            else {
+                low = mid + 1;
             }
         }
-    return ans;
+
+        return low;
     }
 };
